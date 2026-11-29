@@ -223,7 +223,7 @@ This project was conducted as an independent, AI-assisted research investigation
 
 My contributions included defining the research objectives, directing the experimental workflow, reviewing methodological decisions, evaluating competing hypotheses, and determining the scope of subsequent investigations, as well as participating in experimental execution, analysis, and debugging.
 
-AI coding and research assistants were used for experimental design, implementation, literature exploration, experimental execution, analysis, debugging, and documentation.
+AI coding and research assistants were used for experimental design, implementation, literature exploration and documentation.
 
 The repository preserves experimental protocols, negative findings, raw results, integrity checks, and documented methodological limitations to make the investigation transparent and reproducible.
 
